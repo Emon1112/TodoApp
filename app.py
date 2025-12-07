@@ -17,7 +17,7 @@ def showtasks(taskparams):
         print("Tasks are empty")
 
     print("\Your tasks:")
-    for i,task in enumerate(tasks,start=1):
+    for i,task in enumerate(taskparams,start=1):
         print(f"{i}. {task}")
 
 
