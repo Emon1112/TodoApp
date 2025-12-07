@@ -21,6 +21,18 @@ def showtasks(taskparams):
         print(f"{i}. {task}")
 
 
+def Delete_task(taskparams):
+    showtasks(taskparams)
+    if not taskparams:
+        return
+    task_num = int(input("Enter task number to remove: "))
+    if 1 <= task_num <= len(taskparams):
+        removed = taskparams.pop(task_num - 1)
+        print(f"Task '{removed}' removed!")
+    else:
+        print("Invalid task number!")
+
+
 
 def main():
     tasks=[]
@@ -33,6 +45,20 @@ def main():
 
         elif choice=="2":
             showtasks(tasks)
+
+        elif choice=="3":
+            Delete_task(tasks)
+
+        elif choice=="4":
+            print("GoodBye!")
+            break
+        else:
+            print("Invalid choice! Try Again.")
+
+if __name__=="__main__":
+    main()
+
+        
 
         
             
