@@ -12,7 +12,13 @@ def addtask(tasksparams):
     print(f"added the item {item} in tasks ")
     
 
+def showtasks(taskparams):
+    if not taskparams:
+        print("Tasks are empty")
 
+    print("\Your tasks:")
+    for i,task in enumerate(tasks,start=1):
+        print(f"{i}. {task}")
 
 
 
@@ -25,7 +31,10 @@ def main():
         if choice=="1":
             addtask(tasks)
 
-            
+        elif choice=="2":
+            showtasks(tasks)
+
+        
             
 
 
